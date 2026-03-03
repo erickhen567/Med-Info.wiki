@@ -1,0 +1,1 @@
+O objetivo geral do projeto é ter um banco de dados onde seja possível encontrar a informação da maioria dos remédios disponíveis na rede pública do Brasil.
