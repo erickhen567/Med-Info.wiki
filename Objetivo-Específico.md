@@ -1,0 +1,1 @@
+Fazer pesquisas e encontrar informações de remédios com data de fabricação, rótulo, descrição e problemas que são resolvidos ao ingerir a medicação.
