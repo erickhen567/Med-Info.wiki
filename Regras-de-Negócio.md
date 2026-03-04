@@ -43,4 +43,6 @@ RN12. O sistema deve exigir autenticação para acesso às funcionalidades admin
 
 RN13. Usuários comuns poderão apenas realizar consultas e visualizações.
 
-RN14. O banco de substância que faz o medicamento funcionar.
+RN14. Usuários comuns poderão apenas realizar consultas e visualizações.
+
+RN15. O banco de dados deve garantir a integridade e consistência das informações cadastradas.
