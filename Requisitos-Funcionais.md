@@ -75,14 +75,6 @@ Referência: RN9, RN11 | HU7, HU8
 Descrição:
 O sistema deve permitir que administradores editem informações de medicamentos cadastrados.
 
-RNF2 – Confiabilidade e Backup de Dados
-
-Classificação: Não Funcional – Confiabilidade
-Referência: RN9, RN11, RN12 | HU7, HU8, HU11
-
-Descrição:
-O sistema deve garantir a integridade das informações armazenadas, realizando backup automático diário do banco de dados para prevenir perda de dados.
-
 RF7 – Exclusão de medicamento
 
 Classificação: Funcional
@@ -101,7 +93,7 @@ O sistema deve impedir o cadastro de medicamentos com mesmo nome e mesma data de
 
 Prioridade Baixa:
 
-RNF3 – Desempenho na Pesquisa de Medicamentos
+RNF2 – Desempenho na Pesquisa de Medicamentos
 
 Classificação: Não Funcional – Desempenho
 Referência: RN1, RN3 | HU1, HU2
@@ -125,7 +117,7 @@ Referência: RN2 | HU13
 Descrição:
 O sistema deve permitir filtrar medicamentos por categoria terapêutica.
 
-RNF4 – Usabilidade da Interface
+RNF3 – Usabilidade da Interface
 
 Classificação: Não Funcional – Usabilidade
 Referência: RN1, RN5 | HU1, HU4, HU5
@@ -133,7 +125,7 @@ Referência: RN1, RN5 | HU1, HU4, HU5
 Descrição:
 O sistema deve apresentar interface gráfica intuitiva e organizada, permitindo que usuários realizem pesquisas e visualizem informações de medicamentos sem necessidade de treinamento técnico prévio.
 
-RNF5 – Compatibilidade com Ambiente Desktop
+RNF4 – Compatibilidade com Ambiente Desktop
 
 Classificação: Não Funcional – Portabilidade
 Referência: RN1 | HU1, HU7
