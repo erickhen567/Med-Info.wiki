@@ -5,12 +5,21 @@ O uso de um modelo padronizado permite que todos os testes sigam a mesma estrutu
 
 
 ID:
+
 Nome:
+
 Tipo: (Aceite / Controle de Falha)
+
 Técnica: (Partição / Borda / Decisão)
+
 Requisito / Falha:
+
 Objetivo:
+
 Entrada:
+
 Passos:
+
 Resultado Esperado:
+
 Status:
