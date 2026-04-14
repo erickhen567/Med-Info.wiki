@@ -21,6 +21,16 @@ A tabela abaixo apresenta os modos de falha identificados, seus efeitos no siste
 
 A representação gráfica abaixo correlaciona a **Severidade** e a **Ocorrência** das falhas listadas na tabela anterior, permitindo uma visualização rápida dos riscos que exigem maior atenção.
 
-![Matriz FMEA](INSIRA_O_LINK_DA_IMAGEM_AQUI)
+### Visualização da Matriz (Severidade x Ocorrência)
 
----
+| S \ O | 1-2 (Raro) | 3-4 (Pouco) | 5-6 (Frequente) | 7-10 (Muito) |
+| :--- | :---: | :---: | :---: | :---: |
+| **9-10 (Crítico)** | 🟢 | 🟡 (F4, F3) | 🔴 | 🔴 |
+| **7-8 (Alto)** | 🟢 | 🟡 (F8) | 🟡 (F1, F2, F5, F7) | 🔴 |
+| **4-6 (Médio)** | 🟢 | 🟢 | 🟡 (F6) | 🟡 |
+| **1-3 (Baixo)** | 🟢 | 🟢 | 🟢 | 🟢 |
+
+**Legenda:**
+- 🔴 **Crítico:** Ação imediata necessária.
+- 🟡 **Moderado:** Monitoramento e testes prioritários.
+- 🟢 **Baixo:** Risco aceitável sob controle.
