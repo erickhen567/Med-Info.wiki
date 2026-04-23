@@ -6,5 +6,5 @@
 * [[CT ‐ 04: Limite Máximo de Caracteres ‐ Erick H.]]
 
 ### Tabela de Decisão
-* [[CT-05 - Controle de Acesso Administrativo]]
+* [[CT ‐ 05: Controle de Acesso Administrativo ‐ Erick H.]]
 * [[CT-06 - Regras de Cadastro e Duplicidade]]
