@@ -3,7 +3,7 @@
 Índice de testes modelados utilizando técnicas de Caixa Preta.
 
 ### Análise de Valor de Borda
-* [[CT-04 - Limite Máximo de Caracteres]]
+* [[CT ‐ 04: Limite Máximo de Caracteres ‐ Erick H.]]
 
 ### Tabela de Decisão
 * [[CT-05 - Controle de Acesso Administrativo]]
