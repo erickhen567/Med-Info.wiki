@@ -7,4 +7,4 @@
 
 ### Tabela de Decisão
 * [[CT ‐ 05: Controle de Acesso Administrativo ‐ Erick H.]]
-* [[CT-06 - Regras de Cadastro e Duplicidade]]
+* [[CT ‐ 06: Regras de Cadastro e Duplicidade ‐ Erick H.]]
