@@ -43,10 +43,9 @@ Os arquivos abaixo foram gerados automaticamente pelo Robot Framework após a ex
 
 | Arquivo | Descrição | Link |
 |---------|-----------|------|
-| report.html | Resumo executivo da execução | [Abrir report.html](../tests/robot/report.html) |
-| log.html | Log detalhado da execução | [Abrir log.html](../tests/robot/log.html) |
-| output.xml | Resultado bruto da execução | [Abrir output.xml](../tests/robot/output.xml) |
-
+| report.html | Resumo executivo da execução | [Abrir report.html](https://github.com/erickhen567/Med-Info/blob/main/tests/alana/report_login.html) |
+| log.html | Log detalhado da execução | [Abrir log.html](https://github.com/erickhen567/Med-Info/blob/main/tests/alana/log_login.html) |
+| output.xml | Resultado bruto da execução | [Abrir output.xml](https://github.com/erickhen567/Med-Info/blob/main/tests/alana/output_login.xml) |
 ---
 
 ## Resumo dos Resultados
