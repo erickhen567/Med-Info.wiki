@@ -47,7 +47,7 @@
 - **Resultado obtido:** `200 — Múltiplos medicamentos`
 - **Status:** ✅ Aprovado
 
-> <img width="527" height="600" alt="api2-ct04" src="https://github.com/user-attachments/assets/bf7af77e-e110-4bda-b080-4a969f860051" />
+> <img width="913" height="1600" alt="api2-ct04" src="https://github.com/user-attachments/assets/9775b2c9-65a0-4f09-8d58-caa37c5e73dc" />
 
 ---
 
