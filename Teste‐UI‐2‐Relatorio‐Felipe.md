@@ -33,7 +33,8 @@ python3 -m robot teste_detalhes_medicamento.robot
 | CT04 — Problemas tratados | Campo problemas preenchido | Campo problemas preenchido | ✅ Aprovado |
 | CT05 — Fechar modal | Modal fechado | Modal fechado | ✅ Aprovado |
 
-> 📸 _Inserir print do relatório do Robot Framework aqui_
+<img width="879" height="677" alt="report-ui2" src="https://github.com/user-attachments/assets/e2d90419-deac-4899-89ba-8b1cd811e9ba" />
+
 
 ---
 
