@@ -33,7 +33,8 @@ python3 -m robot teste_cadastro_medicamento.robot
 | CT04 — Campos ausentes | Campos obrigatórios | Campos obrigatórios | ✅ Aprovado |
 | CT05 — Duplicado | Medicamento duplicado | Medicamento duplicado | ✅ Aprovado |
 
-> 📸 _Inserir print do relatório do Robot Framework aqui_
+<img width="873" height="721" alt="report-ui1" src="https://github.com/user-attachments/assets/bb823f3c-d5a0-46be-b71a-088146e4cbe4" />
+
 
 ---
 
