@@ -20,7 +20,8 @@
 - **Resultado obtido:** `200 — Dados completos do medicamento`
 - **Status:** ✅ Aprovado
 
-> 📸 _Inserir print do Postman aqui_
+<img width="556" height="730" alt="api2-ct01" src="https://github.com/user-attachments/assets/45ce70e1-bed3-47cd-a807-71f0f233edac" />
+
 
 ---
 
@@ -29,7 +30,8 @@
 - **Resultado obtido:** `200 — Dados completos do medicamento`
 - **Status:** ✅ Aprovado
 
-> 📸 _Inserir print do Postman aqui_
+<img width="559" height="729" alt="api2-ct02" src="https://github.com/user-attachments/assets/780ac378-26d3-4e87-8b13-5f380abe4df9" />
+
 
 ---
 
@@ -38,7 +40,8 @@
 - **Resultado obtido:** `404 — Medicamento não encontrado`
 - **Status:** ✅ Aprovado
 
-> 📸 _Inserir print do Postman aqui_
+<img width="555" height="730" alt="api2-ct03" src="https://github.com/user-attachments/assets/e99601f1-70b5-49ab-b7ae-ed99cf2b6cfd" />
+
 
 ---
 
@@ -47,7 +50,8 @@
 - **Resultado obtido:** `404 — Medicamento não encontrado`
 - **Status:** ✅ Aprovado
 
-> 📸 _Inserir print do Postman aqui_
+<img width="573" height="732" alt="api2-ct04" src="https://github.com/user-attachments/assets/89899b4a-0c26-4c19-91b7-7dae38ddf951" />
+
 
 ---
 
@@ -56,7 +60,8 @@
 - **Resultado obtido:** `200 — Dados do primeiro medicamento`
 - **Status:** ✅ Aprovado
 
-> 📸 _Inserir print do Postman aqui_
+<img width="555" height="730" alt="api2-ct05" src="https://github.com/user-attachments/assets/402aa455-68df-4c4a-b041-4800e8f807d0" />
+
 
 ---
 
