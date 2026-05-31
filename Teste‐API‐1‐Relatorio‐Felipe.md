@@ -20,7 +20,8 @@
 - **Resultado obtido:** `201 — Medicamento cadastrado com sucesso`
 - **Status:** ✅ Aprovado
 
-> 📸 _Inserir print do Postman aqui_
+<img width="549" height="730" alt="api1-ct01" src="https://github.com/user-attachments/assets/2904ff01-7d8a-439a-837c-44f4528ea111" />
+
 
 ---
 
@@ -29,7 +30,8 @@
 - **Resultado obtido:** `401 — Token não fornecido`
 - **Status:** ✅ Aprovado
 
-> 📸 _Inserir print do Postman aqui_
+<img width="558" height="730" alt="api1-ct02" src="https://github.com/user-attachments/assets/fec6459b-e7d5-46eb-b29f-d8b8331eaf6c" />
+
 
 ---
 
@@ -38,7 +40,8 @@
 - **Resultado obtido:** `400 — Campos obrigatórios ausentes`
 - **Status:** ✅ Aprovado
 
-> 📸 _Inserir print do Postman aqui_
+<img width="555" height="730" alt="api1-ct03" src="https://github.com/user-attachments/assets/c5cb1764-8fe3-491f-9bdb-fc3f00aa3bdb" />
+
 
 ---
 
@@ -47,7 +50,8 @@
 - **Resultado obtido:** `400 — Data inválida`
 - **Status:** ✅ Aprovado
 
-> 📸 _Inserir print do Postman aqui_
+<img width="553" height="730" alt="api1-ct04" src="https://github.com/user-attachments/assets/fd580d69-c7a9-470e-96ed-555b4d87e956" />
+
 
 ---
 
@@ -56,7 +60,8 @@
 - **Resultado obtido:** `409 — Medicamento duplicado`
 - **Status:** ✅ Aprovado
 
-> 📸 _Inserir print do Postman aqui_
+<img width="558" height="732" alt="api1-ct05" src="https://github.com/user-attachments/assets/e3979d4a-7445-4105-a4e8-4655742002e1" />
+
 
 ---
 
