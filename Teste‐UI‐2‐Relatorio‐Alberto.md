@@ -14,7 +14,7 @@ Tela de Edição de Medicamento — `http://localhost:5500/admin.html`
 | Data de execução | 27/05/2026 |
 
 ## Arquivo de teste
-[teste_edicao_medicamento.robot](../blob/main/tests/alberto/robot/teste_edicao_medicamento.robot)
+[teste_edicao_medicamento.robot](https://github.com/erickhen567/Med-Info/blob/main/tests/alberto/robot/teste_edicao_medicamento.robot)
 
 ## Comando de execução utilizado
 ```bash
@@ -33,7 +33,7 @@ python3 -m robot teste_edicao_medicamento.robot
 | CT04 — ID inexistente | Não encontrado | Não encontrado | ✅ Aprovado |
 | CT05 — Só descrição | Apenas descrição alterada | Apenas descrição alterada | ✅ Aprovado |
 
-> 📸 _Inserir print do relatório do Robot Framework aqui_
+> <img width="885" height="688" alt="report-ui2" src="https://github.com/user-attachments/assets/0698da49-b1f1-4831-bddc-33d6e2f617ef" />
 
 ---
 
@@ -41,9 +41,9 @@ python3 -m robot teste_edicao_medicamento.robot
 
 | Arquivo | Descrição | Link |
 |---------|-----------|------|
-| report.html | Resumo executivo da execução | [Abrir report.html](../blob/main/tests/alberto/report_edicao.html) |
-| log.html | Log detalhado da execução | [Abrir log.html](../blob/main/tests/alberto/log_edicao.html) |
-| output.xml | Resultado bruto da execução | [Abrir output.xml](../blob/main/tests/alberto/output_edicao.xml) |
+| report.html | Resumo executivo da execução | [Abrir report.html](https://github.com/erickhen567/Med-Info/blob/main/tests/alberto/robot/report_edicao_medicamentos.html) |
+| log.html | Log detalhado da execução | [Abrir log.html](https://github.com/erickhen567/Med-Info/blob/main/tests/alberto/robot/log_exclusao.html) |
+| output.xml | Resultado bruto da execução | [Abrir output.xml](https://github.com/erickhen567/Med-Info/blob/main/tests/alberto/robot/output_exclusao.xml) |
 
 ---
 
