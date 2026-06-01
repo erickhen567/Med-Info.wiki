@@ -41,9 +41,9 @@ python3 -m robot teste_exclusao_medicamento.robot
 
 | Arquivo | Descrição | Link |
 |---------|-----------|------|
-| report.html | Resumo executivo da execução | [Abrir report.html](../blob/main/tests/alberto/report_exclusao.html) |
-| log.html | Log detalhado da execução | [Abrir log.html](../blob/main/tests/alberto/log_exclusao.html) |
-| output.xml | Resultado bruto da execução | [Abrir output.xml](../blob/main/tests/alberto/output_exclusao.xml) |
+| report.html | Resumo executivo da execução | [Abrir report.html](https://github.com/erickhen567/Med-Info/blob/main/tests/alberto/robot/report_exclusao_medicamentos.html) |
+| log.html | Log detalhado da execução | [Abrir log.html](https://github.com/erickhen567/Med-Info/blob/main/tests/alberto/robot/log_exclusao.html) |
+| output.xml | Resultado bruto da execução | [Abrir output.xml](https://github.com/erickhen567/Med-Info/blob/main/tests/alberto/robot/output_exclusao.xml) |
 
 ---
 
