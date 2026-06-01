@@ -41,7 +41,7 @@ python3 -m robot teste_busca_substancia.robot
 
 | Arquivo | Descrição | Link |
 |---------|-----------|------|
-| report.html | Resumo executivo da execução | [Abrir report.html](../blob/main/tests/erickhenrique/report_busca_substancia.html) |
+| report.html | Resumo executivo da execução | [Abrir report.html](https://github.com/erickhen567/Med-Info/blob/main/tests/erick_henrique/robot/report_cadastro.html) |
 | log.html | Log detalhado da execução | [Abrir log.html](../blob/main/tests/erickhenrique/log_busca_substancia.html) |
 | output.xml | Resultado bruto da execução | [Abrir output.xml](../blob/main/tests/erickhenrique/output_busca_substancia.xml) |
 
