@@ -2,7 +2,7 @@
 
 ## Testes de Aceite
 
-* T1 – Cadastro de medicamento válido
+* [CT 01 Érick Lopes](https://github.com/erickhen567/Med-Info/wiki/CT-01-%C3%89rick-Lopes)
 * T2 – Consulta de medicamento cadastrado
 * T3 – Atualização de estoque
 * T4 – Exclusão de medicamento
