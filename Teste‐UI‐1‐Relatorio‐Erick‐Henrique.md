@@ -14,7 +14,7 @@ Tela de Busca por Substância — `http://localhost:5500/index.html`
 | Data de execução | 27/05/2026 |
 
 ## Arquivo de teste
-[teste_busca_substancia.robot](../blob/main/tests/erickhenrique/robot/teste_busca_substancia.robot)
+[teste_busca_substancia.robot](https://github.com/erickhen567/Med-Info/blob/main/tests/erick_henrique/robot/teste_busca_substancia.robot)
 
 ## Comando de execução utilizado
 ```bash
