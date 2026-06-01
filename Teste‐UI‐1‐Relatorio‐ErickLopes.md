@@ -43,7 +43,7 @@ python3 -m robot teste_listagem_medicamentos.robot
 | Arquivo | Descrição | Link |
 |---------|-----------|------|
 | report.html | Resumo executivo da execução | tests/erick_lopes/robot/report-ui1.html |
-| log.html | Log detalhado da execução | tests/erick_lopes/robot/log_listagem.html |
+| log.html | Log detalhado da execução | log_listagem.html |
 | output.xml | Resultado bruto da execução | tests/erick_lopes/robot/output_listagem.xml|
 
 ---
