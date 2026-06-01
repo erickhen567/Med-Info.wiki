@@ -41,9 +41,9 @@ python3 -m robot teste_busca_categoria.robot
 
 | Arquivo | Descrição | Link |
 |---------|-----------|------|
-| report.html | Resumo executivo da execução | [Abrir report.html](../blob/main/tests/erickhenrique/report_busca_categoria.html) |
-| log.html | Log detalhado da execução | [Abrir log.html](../blob/main/tests/erickhenrique/log_busca_categoria.html) |
-| output.xml | Resultado bruto da execução | [Abrir output.xml](../blob/main/tests/erickhenrique/output_busca_categoria.xml) |
+| report.html | Resumo executivo da execução | [Abrir report.html](https://github.com/erickhen567/Med-Info/blob/main/tests/erick_henrique/robot/report_detalhes.html) |
+| log.html | Log detalhado da execução | [Abrir log.html](https://github.com/erickhen567/Med-Info/blob/main/tests/erick_henrique/robot/log_busca_categoria.html) |
+| output.xml | Resultado bruto da execução | [Abrir output.xml](https://github.com/erickhen567/Med-Info/blob/main/tests/erick_henrique/robot/output_busca_categoria.xml) |
 
 ---
 
