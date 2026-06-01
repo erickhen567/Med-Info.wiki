@@ -6,7 +6,7 @@
 * [CT 02 Érick Lopes](https://github.com/erickhen567/Med-Info/wiki/CT-02-%C3%89rick-Lopes)
 * [CT 03 Érick Lopes](https://github.com/erickhen567/Med-Info/wiki/CT-03-%C3%89rick-Lopes)
 * [CT 04 Érick Lopes](https://github.com/erickhen567/Med-Info/wiki/CT-04-%C3%89rick-Lopes)
-* T5 – Validação de campos obrigatórios
+* [CT 05 Érick Lopes](https://github.com/erickhen567/Med-Info/wiki/CT-05-%C3%89rick-Lopes)
 
 ## Testes de Controle de Falha
 
