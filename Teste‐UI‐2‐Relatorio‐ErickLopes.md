@@ -15,7 +15,7 @@ Fluxo Completo de Navegação — `http://localhost:5500/index.html`
 
 ## Arquivo de teste
 
-https://github.com/erickhen567/Med-Info/blob/49b7b360b63342f3ce010177f6d7d1430a90c62f/tests/erick_lopes/robot/teste_fluxo_navegacao.robot
+[teste_fluxo_navegacao.robot](https://github.com/erickhen567/Med-Info/blob/49b7b360b63342f3ce010177f6d7d1430a90c62f/tests/erick_lopes/robot/teste_fluxo_navegacao.robot)
 
 ## Comando de execução utilizado
 ```bash
