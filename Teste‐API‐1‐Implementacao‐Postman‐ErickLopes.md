@@ -1,61 +1,137 @@
-# Documentação do Endpoint — Teste de API 1
+# Implementação no Postman — Teste de API 1
 
 ## Endpoint
-`GET /medicamentos`
+`GET http://localhost:3000/medicamentos`
 
-## Descrição
-Responsável pela listagem e busca de medicamentos disponíveis na rede pública do Brasil.
-Quando nenhum parâmetro é informado, retorna todos os medicamentos cadastrados.
-Aceita filtros opcionais por nome, substância ou categoria terapêutica.
-Referências: **RF1**, **RF2**, **RF10**, **HU1**, **HU2**, **HU13**, **RN1**, **RN3**, **RN4**.
-
----
-
-## Requisição
+## Configuração da Requisição
 
 ### Headers
 | Key | Value |
 |-----|-------|
 | Content-Type | application/json |
 
-### Query Parameters (todos opcionais)
-| Parâmetro | Tipo | Descrição | Exemplo |
-|-----------|------|-----------|---------|
-| `nome` | string | Filtra por nome comercial | `?nome=Paracetamol` |
-| `substancia` | string | Filtra por substância ativa | `?substancia=Dipirona` |
-| `categoria` | string | Filtra por categoria terapêutica | `?categoria=Analgésico` |
-
-> Se nenhum parâmetro for informado, retorna todos os medicamentos disponíveis na rede pública.
+### Autenticação
+Não aplicável (endpoint público).
 
 ---
 
-## Respostas
+## Caso de Teste 01 — Listagem sem filtros
 
-### 200 — Listagem com sucesso
-```json
-{
-  "status": "sucesso",
-  "total": 5,
-  "dados": [
-    {
-      "id": 1,
-      "nome": "Paracetamol 500mg",
-      "substancias": ["Paracetamol"],
-      "dataCriacao": "01/01/1956",
-      "categoriaTerapeutica": "Analgésico",
-      "tipoMedicamento": "genérico",
-      "disponivelRedePublica": true
-    }
-  ]
-}
+### URL
+```
+GET http://localhost:3000/medicamentos
 ```
 
-### 404 — Nenhum resultado encontrado
-```json
-{
-  "status": "erro",
-  "mensagem": "Nenhum medicamento encontrado para os critérios informados",
-  "codigoErro": "NENHUM_RESULTADO",
-  "timestamp": "2026-05-27T10:00:00Z"
-}
+### Testes (Postman → aba Tests)
+```javascript
+pm.test("Status code deve ser 200", function () {
+  pm.response.to.have.status(200);
+});
+pm.test("Status deve ser sucesso", function () {
+  var json = pm.response.json();
+  pm.expect(json.status).to.eql("sucesso");
+});
+pm.test("Deve retornar múltiplos medicamentos", function () {
+  var json = pm.response.json();
+  pm.expect(json.total).to.be.greaterThan(1);
+  pm.expect(json.dados).to.be.an("array");
+});
+pm.test("Todos os medicamentos devem estar disponíveis na rede pública", function () {
+  var json = pm.response.json();
+  json.dados.forEach(function(m) {
+    pm.expect(m.disponivelRedePublica).to.be.true;
+  });
+});
 ```
+
+---
+
+## Caso de Teste 02 — Filtro por nome válido
+
+### URL
+```
+GET http://localhost:3000/medicamentos?nome=Losartana
+```
+
+### Testes (Postman → aba Tests)
+```javascript
+pm.test("Status code deve ser 200", function () {
+  pm.response.to.have.status(200);
+});
+pm.test("Resultado deve conter Losartana no nome", function () {
+  var json = pm.response.json();
+  var nomes = json.dados.map(m => m.nome.toLowerCase());
+  pm.expect(nomes.some(n => n.includes("losartana"))).to.be.true;
+});
+```
+
+---
+
+## Caso de Teste 03 — Filtro por categoria válida
+
+### URL
+```
+GET http://localhost:3000/medicamentos?categoria=Hipoglicemiante
+```
+
+### Testes (Postman → aba Tests)
+```javascript
+pm.test("Status code deve ser 200", function () {
+  pm.response.to.have.status(200);
+});
+pm.test("Resultados devem ser da categoria Hipoglicemiante", function () {
+  var json = pm.response.json();
+  json.dados.forEach(function(m) {
+    pm.expect(m.categoriaTerapeutica.toLowerCase()).to.include("hipoglicemiante");
+  });
+});
+```
+
+---
+
+## Caso de Teste 04 — Filtro com valor inexistente
+
+### URL
+```
+GET http://localhost:3000/medicamentos?nome=MedicamentoXYZ999
+```
+
+### Testes (Postman → aba Tests)
+```javascript
+pm.test("Status code deve ser 404", function () {
+  pm.response.to.have.status(404);
+});
+pm.test("Código do erro deve ser NENHUM_RESULTADO", function () {
+  var json = pm.response.json();
+  pm.expect(json.codigoErro).to.eql("NENHUM_RESULTADO");
+});
+```
+
+---
+
+## Caso de Teste 05 — Parâmetro com 1 caractere
+
+### URL
+```
+GET http://localhost:3000/medicamentos?nome=L
+```
+
+### Testes (Postman → aba Tests)
+```javascript
+pm.test("Status code deve ser 200", function () {
+  pm.response.to.have.status(200);
+});
+pm.test("Deve retornar ao menos 1 resultado", function () {
+  var json = pm.response.json();
+  pm.expect(json.total).to.be.greaterThan(0);
+});
+```
+
+---
+
+## Como executar no Postman
+
+1. Abra o Postman
+2. Crie uma nova requisição do tipo **GET**
+3. Certifique-se de que a API está rodando em `http://localhost:3000`
+4. Execute cada caso de teste alterando a URL conforme descrito
