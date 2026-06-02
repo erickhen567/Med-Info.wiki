@@ -42,8 +42,8 @@ python3 -m robot teste_edicao_medicamento.robot
 | Arquivo | Descrição | Link |
 |---------|-----------|------|
 | report.html | Resumo executivo da execução | [Abrir report.html](https://github.com/erickhen567/Med-Info/blob/main/tests/alberto/robot/report_edicao_medicamentos.html) |
-| log.html | Log detalhado da execução | [Abrir log.html](https://github.com/erickhen567/Med-Info/blob/main/tests/alberto/robot/log_exclusao.html) |
-| output.xml | Resultado bruto da execução | [Abrir output.xml](https://github.com/erickhen567/Med-Info/blob/main/tests/alberto/robot/output_exclusao.xml) |
+| log.html | Log detalhado da execução | [Abrir log.html](https://github.com/erickhen567/Med-Info/blob/main/tests/alberto/robot/log_edicao.html) |
+| output.xml | Resultado bruto da execução | [Abrir output.xml](https://github.com/erickhen567/Med-Info/blob/main/tests/alberto/robot/output_edicao.xml) |
 
 ---
 
