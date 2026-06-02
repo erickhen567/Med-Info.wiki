@@ -4,7 +4,7 @@
 
 * [CT 01 Alberto](https://github.com/erickhen567/Med-Info/wiki/CT-01-%E2%80%90-Alberto)
 * [CT 02 Alberto](https://github.com/erickhen567/Med-Info/wiki/CT-02-%E2%80%90-Alberto)
-* [CT 03 Érick Lopes](https://github.com/erickhen567/Med-Info/wiki/CT-03-%C3%89rick-Lopes)
+* [CT 03 Alberto](https://github.com/erickhen567/Med-Info/wiki/CT-03-%E2%80%90-Alberto)
 * [CT 04 Érick Lopes](https://github.com/erickhen567/Med-Info/wiki/CT-04-%C3%89rick-Lopes)
 * [CT 05 Érick Lopes](https://github.com/erickhen567/Med-Info/wiki/CT-05-%C3%89rick-Lopes)
 
