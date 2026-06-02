@@ -1,11 +1,5 @@
 Controle de Risco
 
-**Aqui está o controle de risco estruturado conforme o modelo do link que você compartilhou, baseado em testes de software e análise FMEA. Ele organiza as ações de controle em casos de teste específicos para garantir qualidade e segurança no app de medicamentos.**
-
----
-
-## 📋 Plano de Ações de Controle
-
 ### [AC-01] Teste de Busca por Nome
 - **Descrição:** Buscar medicamento por nome exato e parcial.  
 - **Objetivo:** Garantir que o sistema retorne corretamente os dados completos.  
