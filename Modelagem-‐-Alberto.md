@@ -10,8 +10,8 @@
 
 ## Testes de Controle de Falha
 
-* [CTF 01 Érick Lopes](https://github.com/erickhen567/Med-Info/wiki/CTF-01-%C3%89rick-Lopes)
-* [CTF 02 Érick Lopes](https://github.com/erickhen567/Med-Info/wiki/CTF-02-%C3%89rick-Lopes)
-* [CTF 03 Érick Lopes](https://github.com/erickhen567/Med-Info/wiki/CTF-03-%C3%89rick-Lopes)
-* [CTF 04 Érick Lopes](https://github.com/erickhen567/Med-Info/wiki/CTF-04-%C3%89rick-Lopes)
-* [CTF 05 Érick Lopes](https://github.com/erickhen567/Med-Info/wiki/CTF-05-%C3%89rick-Lopes)
+* [CTF 01 Alberto](https://github.com/erickhen567/Med-Info/wiki/CTF-01-Alberto)
+* [CTF 02 Alberto]()
+* [CTF 03 Alberto]()
+* [CTF 04 Alberto]()
+* [CTF 05 Alberto]()
