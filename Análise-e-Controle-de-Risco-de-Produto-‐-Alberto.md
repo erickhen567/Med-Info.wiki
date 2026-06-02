@@ -1,11 +1,9 @@
 Tabela FMEA
-<img width="921" height="324" alt="image" src="https://github.com/user-attachments/assets/b1fc7308-f116-4e55-9fab-4fb0c03a9acf" />
+<img width="749" height="427" alt="image" src="https://github.com/user-attachments/assets/1e9a5d8a-e5a6-4639-b40a-b9d3e22892c8" />
 
-Matriz FMEA (Severidade × Ocorrência)
-Classificação de risco:
-•	Alto risco → RPN > 150
-•	Médio risco → 80–150
-•	Baixo risco → < 80
+Escala de classificação usada:
+<img width="317" height="284" alt="image" src="https://github.com/user-attachments/assets/19381044-356d-4309-9f00-83b829a95a23" />
+
 
 Severidade ↑
 
