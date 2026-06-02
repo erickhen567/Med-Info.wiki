@@ -11,7 +11,7 @@
 ## Testes de Controle de Falha
 
 * [CTF 01 Alberto](https://github.com/erickhen567/Med-Info/wiki/CTF-01-Alberto)
-* [CTF 02 Alberto]()
-* [CTF 03 Alberto]()
-* [CTF 04 Alberto]()
-* [CTF 05 Alberto]()
+* [CTF 02 Alberto](https://github.com/erickhen567/Med-Info/wiki/CTF-02-%E2%80%90-Alberto)
+* [CTF 03 Alberto](https://github.com/erickhen567/Med-Info/wiki/CTF-03-%E2%80%90-Alberto)
+* [CTF 04 Alberto](https://github.com/erickhen567/Med-Info/wiki/CTF-04-%E2%80%90-Alberto)
+* [CTF 05 Alberto](https://github.com/erickhen567/Med-Info/wiki/CTF-05-%E2%80%90-Alberto)
