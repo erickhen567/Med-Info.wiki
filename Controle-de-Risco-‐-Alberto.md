@@ -1,49 +1,49 @@
 Controle de Risco
 
-Ações de Controle Baseadas em Teste
-1. Teste de Validação de Dados de Cartão
-<img width="718" height="155" alt="image" src="https://github.com/user-attachments/assets/d6de128c-783e-44e1-b506-e8b47e70feec" />
+[AC-01] Teste de Busca por Nome
+Descrição: Buscar medicamento por nome exato e parcial.
 
-2. Teste de Autenticação com Credenciais Válidas
-<img width="712" height="148" alt="image" src="https://github.com/user-attachments/assets/9cb1b662-1f90-4931-a87c-48244fa23b0f" />
+Objetivo: Garantir que o sistema retorne corretamente os dados completos.
 
-3. Teste de Autenticação com Credenciais Inválidas
-<img width="712" height="153" alt="image" src="https://github.com/user-attachments/assets/4745dd6c-fc0e-4f9f-96d4-616aed599400" />
+Risco controlado: Falha de busca (F1).
 
-4. Teste de Atualização de Preço no Carrinho
-<img width="728" height="152" alt="image" src="https://github.com/user-attachments/assets/dabea849-756f-4de0-a09e-4d119144f687" />
+[AC-02] Teste de Equivalência por Substância
+Descrição: Pesquisar por substância ativa e validar se aparecem todos os equivalentes (genéricos/similares).
 
-5. Teste de Validação de Email e Telefone
-<img width="719" height="154" alt="image" src="https://github.com/user-attachments/assets/9515cb56-b4b7-43bd-813c-e7eba5202035" />
+Risco controlado: Falha de equivalência (F2).
 
-6. Teste de Criptografia de Dados de Pagamento
-<img width="710" height="157" alt="image" src="https://github.com/user-attachments/assets/eb7ac093-47e1-4131-b75a-944ef3edb959" />
+[AC-03] Validação de Campos Obrigatórios
+Descrição: Conferir se na tela de detalhes aparecem informações críticas (descrição, rótulo, posologia, problemas tratados).
 
-7. Teste de Relevância dos Resultados de Busca
-<img width="719" height="177" alt="image" src="https://github.com/user-attachments/assets/ed01076b-bb8c-4c12-a810-142b08546296" />
+Risco controlado: Falha de exibição (F3).
 
-8. Teste de Performance da Busca
-<img width="712" height="154" alt="image" src="https://github.com/user-attachments/assets/5efe2663-7d52-40a5-b9b8-1d4cd7db2efd" />
+[AC-04] Teste de Penetração – Autenticação
+Descrição: Tentar acessar funções administrativas com perfil comum ou sem login.
 
-9. Teste de Complexidade de Senha
-<img width="712" height="154" alt="image" src="https://github.com/user-attachments/assets/8765526a-66af-4e02-853c-da97064d64ca" />
+Objetivo: Bloquear acessos indevidos.
 
-10. Teste de Adição de Item ao Carrinho
-<img width="708" height="150" alt="image" src="https://github.com/user-attachments/assets/3a88bc3e-a97d-4c73-9a46-71be5be2d5a2" />
+Risco controlado: Falha de segurança (F4).
 
-11. Teste de Busca por Produto Existente
-<img width="708" height="150" alt="image" src="https://github.com/user-attachments/assets/13ced920-d597-408c-b167-e6d37c3ef6e2" />
+[AC-05] Teste de Unicidade de Cadastro
+Descrição: Tentar cadastrar medicamento já existente (nome + lote).
 
-12. Teste de Bloqueio Após Tentativas Falhas
-<img width="711" height="155" alt="image" src="https://github.com/user-attachments/assets/d1a76177-9331-4a4e-aaa8-58d231820e5c" />
+Objetivo: Evitar duplicidade.
 
-13. Teste de Persistência do Carrinho
-<img width="710" height="153" alt="image" src="https://github.com/user-attachments/assets/5dc0d604-40ed-4bf6-bec8-00ffd5ecef52" />
+Risco controlado: Falha de duplicidade (F5).
 
-14. Teste de Validação de Campos no Cadastro
-<img width="699" height="150" alt="image" src="https://github.com/user-attachments/assets/eac48ea9-6b7b-4c9a-9e6d-baf6a96735da" />
+[AC-06] Feedback de Busca Negativa
+Descrição: Inserir termos inexistentes e validar se aparece mensagem clara (“Nenhum resultado encontrado”).
 
-Resumo das Ações de Controle
-<img width="710" height="186" alt="image" src="https://github.com/user-attachments/assets/347356d3-c57a-4c49-a80c-8e8be6a2ddf4" />
+Risco controlado: Falha de feedback (F6).
 
-Total de testes propostos: 14 testes
+[AC-07] Teste de Fronteira – Formato de Data
+Descrição: Inserir datas inválidas ou em formato incorreto.
+
+Objetivo: Validar rejeição no front-end e back-end.
+
+Risco controlado: Falha de validação (F7).
+
+[AC-08] Persistência de Auditoria (Logs)
+Descrição: Alterar registro e verificar se log registra data, hora e usuário responsável.
+
+Risco controlado: Falha de rastreabilidade (F8).
