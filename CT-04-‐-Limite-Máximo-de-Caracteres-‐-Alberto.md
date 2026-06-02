@@ -1,2 +1,5 @@
-CT-04 - Limite Máximo de Caracteres
-<img width="775" height="224" alt="image" src="https://github.com/user-attachments/assets/9d6e8325-14bf-4989-a3a1-c7e43bb29e52" />
+Caso de Teste: CT-A-004-PE - Cadastro com Dados Válidos
+Informações Gerais
+<img width="718" height="290" alt="image" src="https://github.com/user-attachments/assets/f733e685-91c2-4aaf-998c-2b5fa00b896d" />
+
+
