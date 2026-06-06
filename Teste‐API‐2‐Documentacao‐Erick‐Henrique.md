@@ -1,66 +1,48 @@
-# Documentação do Endpoint — Teste de API 2
+# Documentação da API — Controle de Acesso Administrativo
 
-## Endpoint
-`GET /medicamentos?categoria={valor}`
+## Endpoint testado
+
+```
+POST /api/medicamentos
+```
 
 ## Descrição
-Responsável pela busca de medicamentos disponíveis na rede pública filtrados por categoria terapêutica.
-Retorna todos os medicamentos que pertençam à categoria informada no parâmetro.
-Referências: **RF10**, **HU13**, **RN2**, **RN3**, **RN4**.
 
----
+Endpoint restrito a administradores. Valida as três regras de acesso da tabela de decisão.
 
 ## Requisição
 
 ### Headers
+
 | Key | Value |
 |-----|-------|
 | Content-Type | application/json |
-
-### Query Parameters
-| Parâmetro | Tipo | Obrigatório | Descrição | Exemplo |
-|-----------|------|-------------|-----------|---------|
-| `categoria` | string | Não | Categoria terapêutica do medicamento | `?categoria=Analgésico` |
-
----
+| Authorization | Bearer {token} (obrigatório) |
 
 ## Respostas
 
-### 200 — Medicamentos encontrados
+### 201 — Admin autenticado (Regra 1)
+
 ```json
-{
-  "status": "sucesso",
-  "total": 2,
-  "dados": [
-    {
-      "id": 1,
-      "nome": "Paracetamol 500mg",
-      "substancias": ["Paracetamol"],
-      "dataCriacao": "01/01/1956",
-      "descricao": "Analgésico e antipirético...",
-      "problemasTratados": ["Cefaleia", "Febre"],
-      "informacoesRotulo": "Tomar 1 comprimido a cada 6 horas...",
-      "tipoMedicamento": "genérico",
-      "categoriaTerapeutica": "Analgésico",
-      "disponivelRedePublica": true
-    },
-    {
-      "id": 2,
-      "nome": "Dipirona Monoidratada 500mg",
-      "substancias": ["Dipirona Monoidratada"],
-      "categoriaTerapeutica": "Analgésico",
-      "disponivelRedePublica": true
-    }
-  ]
-}
+{ "status": "sucesso", "mensagem": "Medicamento cadastrado com sucesso" }
 ```
 
-### 404 — Nenhum resultado encontrado
+### 403 — Usuário comum (Regra 2)
+
 ```json
 {
   "status": "erro",
-  "mensagem": "Nenhum medicamento encontrado para os critérios informados",
-  "codigoErro": "NENHUM_RESULTADO",
-  "timestamp": "2026-05-27T10:00:00Z"
+  "mensagem": "Acesso restrito a administradores",
+  "codigoErro": "ACESSO_NEGADO"
+}
+```
+
+### 401 — Sem autenticação (Regra 3)
+
+```json
+{
+  "status": "erro",
+  "mensagem": "Token não fornecido",
+  "codigoErro": "TOKEN_AUSENTE"
 }
 ```
