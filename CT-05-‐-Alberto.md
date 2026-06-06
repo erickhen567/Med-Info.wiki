@@ -1,9 +1,11 @@
-| ID   | CT05 |
-|------|------|
-| Nome | Controle de Acesso Geral - Teste de Aceitação |
-| Objetivo | Validar se o sistema restringe corretamente o acesso às funcionalidades de acordo com o perfil do usuário |
-| Pré-condição | Sistema em execução, usuários cadastrados com diferentes perfis (ex.: paciente, médico, administrador) |
-| Entradas | Usuário paciente, Usuário médico, Usuário administrador |
-| Passos | 1. Usuário paciente tenta acessar tela de gerenciamento de medicamentos. 2. Usuário médico tenta acessar a mesma tela. 3. Usuário administrador tenta acessar a mesma tela. |
-| Resultado Esperado | 1. Paciente é bloqueado e recebe mensagem de acesso negado. 2. Médico acessa parcialmente (apenas leitura ou prescrição). 3. Administrador acessa totalmente e consegue cadastrar, editar e excluir medicamentos. |
-| Critério de Sucesso | Sistema aplica corretamente as regras de acesso conforme o perfil do usuário |
+Token Inválido
+
+| Campo | Detalhe |
+|-------|---------|
+| **ID** | CT-Alberto-05 |
+| **Título** | Requisição com token JWT inválido ou expirado |
+| **Técnica** | Partição de Equivalência |
+| **Partição** | P5 — Token inválido |
+| **Rastreabilidade** | RF6 / HU8 / RN9 |
+| **Dados de Entrada** | `PUT /medicamentos/1` · body: `{ "descricao": "Nova descrição" }` · Header: `Authorization: Bearer tokeninvalido123` |
+| **Resultado Esperado** | `401 — Token inválido` |
