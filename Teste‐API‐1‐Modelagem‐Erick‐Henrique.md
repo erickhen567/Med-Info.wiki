@@ -1,64 +1,24 @@
-# Modelagem — Teste de API 1
+# CT-04 – Limite Máximo de Caracteres
 
-## Endpoint
-`GET /medicamentos?substancia={valor}`
+**ID:** CT-04
+**Técnica:** Análise de Valor de Borda
+**Rastreabilidade:** Requisito R1
 
-## Técnica Utilizada
-Particionamento de Equivalência
+## Objetivo
 
-## Descrição
-Testa o endpoint de busca de medicamentos por substância ativa no sistema Med Info.
-O endpoint retorna uma lista de medicamentos disponíveis na rede pública que contenham a substância informada.
+Validar que o sistema aceita nomes com até 255 caracteres e rejeita nomes com 256 ou mais caracteres.
 
----
+## Valores de Borda
 
-## Partições de Equivalência
-
-| Índice | Partição | Descrição | Resultado Esperado |
-|--------|----------|-----------|-------------------|
-| P1 | Substância completa existente | Nome exato da substância de um medicamento cadastrado | 200 — Lista com resultados |
-| P2 | Substância parcial existente | Parte do nome da substância de um medicamento cadastrado | 200 — Lista com resultados |
-| P3 | Substância inexistente | Substância que não corresponde a nenhum medicamento | 404 — Nenhum resultado |
-| P4 | Substância com múltiplos resultados | Substância presente em mais de um medicamento | 200 — Lista com múltiplos resultados |
-
----
+| Índice | Entrada | Classificação | Resultado Esperado |
+|:------:|:-------:|:-------------:|-------------------|
+| BVA1 | Nome com 255 caracteres | Limite válido | Medicamento cadastrado com sucesso |
+| BVA2 | Nome com 256 caracteres | Fora do limite | Nome excede o limite de 255 caracteres |
 
 ## Casos de Teste
 
-### CT01 — Partição P1: Substância completa existente
-```
-GET /medicamentos?substancia=Dipirona Monoidratada
-```
-**Resultado esperado:** `200 — Lista com ao menos 1 medicamento contendo a substância "Dipirona Monoidratada"`
+### CT-04A — Nome com 255 caracteres (limite válido)
+**Resultado Esperado:** Sistema aceita — medicamento cadastrado com sucesso.
 
----
-
-### CT02 — Partição P2: Substância parcial existente
-```
-GET /medicamentos?substancia=Amox
-```
-**Resultado esperado:** `200 — Lista com medicamentos cuja substância contenha "Amox"`
-
----
-
-### CT03 — Partição P3: Substância inexistente
-```
-GET /medicamentos?substancia=SubstanciaInexistente99
-```
-**Resultado esperado:** `404 — Nenhum medicamento encontrado`
-
----
-
-### CT04 — Partição P4: Substância com múltiplos resultados
-```
-GET /medicamentos?substancia=a
-```
-**Resultado esperado:** `200 — Lista com múltiplos medicamentos`
-
----
-
-### CT05 — Busca sem parâmetro de substância
-```
-GET /medicamentos
-```
-**Resultado esperado:** `200 — Lista com todos os medicamentos disponíveis`
+### CT-04B — Nome com 256 caracteres (fora do limite)
+**Resultado Esperado:** Sistema rejeita — nome excede o limite de 255 caracteres.
