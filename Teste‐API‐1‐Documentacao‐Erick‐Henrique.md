@@ -1,59 +1,52 @@
-# Documentação do Endpoint — Teste de API 1
+# Documentação da API — Limite de Caracteres no Cadastro
 
 ## Endpoint
-`GET /medicamentos?substancia={valor}`
+
+```
+POST /api/medicamentos
+```
 
 ## Descrição
-Responsável pela busca de medicamentos disponíveis na rede pública do Brasil filtrados por substância ativa.
-Retorna todos os medicamentos que contenham a substância informada no parâmetro.
-Referências: **RF2**, **HU2**, **RN1**, **RN3**, **RN4**.
 
----
+Valida o limite máximo de caracteres do campo `nome` ao cadastrar um medicamento. O sistema aceita até 255 caracteres e rejeita entradas com 256 ou mais.
 
 ## Requisição
 
 ### Headers
+
 | Key | Value |
 |-----|-------|
 | Content-Type | application/json |
+| Authorization | Bearer {token} |
 
-### Query Parameters
-| Parâmetro | Tipo | Obrigatório | Descrição | Exemplo |
-|-----------|------|-------------|-----------|---------|
-| `substancia` | string | Não | Substância ativa do medicamento | `?substancia=Dipirona Monoidratada` |
+### Body
 
----
-
-## Respostas
-
-### 200 — Medicamentos encontrados
 ```json
 {
-  "status": "sucesso",
-  "total": 1,
-  "dados": [
-    {
-      "id": 2,
-      "nome": "Dipirona Monoidratada 500mg",
-      "substancias": ["Dipirona Monoidratada"],
-      "dataCriacao": "15/03/1922",
-      "descricao": "Analgésico e antipirético de amplo uso na rede pública...",
-      "problemasTratados": ["Febre", "Cólica", "Dor pós-operatória"],
-      "informacoesRotulo": "Adultos: 1 comprimido até 4 vezes ao dia...",
-      "tipoMedicamento": "genérico",
-      "categoriaTerapeutica": "Analgésico",
-      "disponivelRedePublica": true
-    }
-  ]
+  "nome": "string (máx. 255 caracteres)",
+  "substancias": ["string"],
+  "dataFabricacao": "DD/MM/AAAA",
+  "descricao": "string"
 }
 ```
 
-### 404 — Nenhum resultado encontrado
+## Respostas
+
+### 201 — Nome aceito (até 255 chars)
+
+```json
+{
+  "status": "sucesso",
+  "mensagem": "Medicamento cadastrado com sucesso"
+}
+```
+
+### 400 — Nome excede limite
+
 ```json
 {
   "status": "erro",
-  "mensagem": "Nenhum medicamento encontrado para os critérios informados",
-  "codigoErro": "NENHUM_RESULTADO",
-  "timestamp": "2026-05-27T10:00:00Z"
+  "mensagem": "Nome excede o limite de 255 caracteres",
+  "codigoErro": "NOME_MUITO_LONGO"
 }
 ```
