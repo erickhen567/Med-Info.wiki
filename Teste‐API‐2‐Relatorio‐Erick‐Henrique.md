@@ -1,70 +1,62 @@
-# Relatório de Execução — Teste de API 2
+# Relatório de Execução — CT-05 Controle de Acesso Administrativo
 
-## Endpoint Testado
-`GET /medicamentos?categoria={valor}`
+## Endpoint testado
 
-## Ambiente de Testes
+```
+POST /api/medicamentos
+```
+
+## Ambiente de testes
+
 | Item | Valor |
 |------|-------|
 | Ferramenta | Postman |
 | Ambiente | Local (localhost) |
 | Base URL | http://localhost:3000 |
-| Data de execução | 27/05/2026 |
+| Data de execução | 06/06/2026 |
+
+## CT-05A — Regra 1: Admin autenticado
+
+**Resultado esperado:** 201 — Medicamento cadastrado com sucesso
+**Resultado obtido:** 201 — Medicamento cadastrado com sucesso
+**Status:** Aprovado
+
+```json
+{ "status": "sucesso", "mensagem": "Medicamento cadastrado com sucesso" }
+```
 
 ---
 
-## Casos de Teste e Evidências
+## CT-05B — Regra 2: Usuário comum
 
-### CT01 — Categoria existente (Analgésico)
-- **Resultado esperado:** `200 — Lista com medicamentos da categoria`
-- **Resultado obtido:** `200 — Lista com medicamentos da categoria`
-- **Status:** ✅ Aprovado
+**Resultado esperado:** 403 — Acesso restrito a administradores
+**Resultado obtido:** 403 — Acesso restrito a administradores
+**Status:** Aprovado
 
-> <img width="521" height="604" alt="api2-ct01" src="https://github.com/user-attachments/assets/7d1835b3-c463-47a9-adc0-c7a576947354" />
-
----
-
-### CT02 — Categoria parcial (Analg)
-- **Resultado esperado:** `200 — Lista com ao menos 1 medicamento`
-- **Resultado obtido:** `200 — Lista com ao menos 1 medicamento`
-- **Status:** ✅ Aprovado
-
-> <img width="520" height="601" alt="api2-ct02" src="https://github.com/user-attachments/assets/18f738ea-9431-4877-93f9-1122d692f709" />
+```json
+{ "status": "erro", "mensagem": "Acesso restrito a administradores", "codigoErro": "ACESSO_NEGADO" }
+```
 
 ---
 
-### CT03 — Categoria inexistente
-- **Resultado esperado:** `404 — Nenhum resultado`
-- **Resultado obtido:** `404 — Nenhum resultado`
-- **Status:** ✅ Aprovado
+## CT-05C — Regra 3: Sem autenticação
 
-> <img width="519" height="600" alt="api2-ct03" src="https://github.com/user-attachments/assets/8c8d5daf-0b74-46b9-a72a-80e43ca7e770" />
+**Resultado esperado:** 401 — Token não fornecido
+**Resultado obtido:** 401 — Token não fornecido
+**Status:** Aprovado
 
----
-
-### CT04 — Categoria com múltiplos resultados
-- **Resultado esperado:** `200 — Múltiplos medicamentos`
-- **Resultado obtido:** `200 — Múltiplos medicamentos`
-- **Status:** ✅ Aprovado
-
-> <img width="913" height="1600" alt="api2-ct04" src="https://github.com/user-attachments/assets/9775b2c9-65a0-4f09-8d58-caa37c5e73dc" />
-
----
-
-### CT05 — Busca sem parâmetro
-- **Resultado esperado:** `200 — Todos os medicamentos`
-- **Resultado obtido:** `200 — Todos os medicamentos`
-- **Status:** ✅ Aprovado
-
-> <img width="524" height="601" alt="api2-ct05" src="https://github.com/user-attachments/assets/1aa505a9-1aaa-42e8-9f76-48bd5575a856" />
+```json
+{ "status": "erro", "mensagem": "Token não fornecido", "codigoErro": "TOKEN_AUSENTE" }
+```
 
 ---
 
 ## Resumo dos Resultados
 
 | Total de testes | Aprovados | Reprovados |
-|----------------|-----------|------------|
-| 5 | 5 | 0 |
+|:---------------:|:---------:|:----------:|
+| 3 | 3 | 0 |
 
 ## Conclusão
-Os testes executados apresentaram conformidade com o comportamento esperado do endpoint `GET /medicamentos?categoria=`, sem divergências entre resultado obtido e resultado esperado.
+
+As três regras da tabela de decisão foram validadas corretamente. Apenas administradores autenticados obtiveram acesso, confirmando o controle de acesso esperado pelo requisito R5.
