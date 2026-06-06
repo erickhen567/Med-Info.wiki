@@ -1,138 +1,76 @@
-# Implementação no Postman — Teste de API 1
+# Implementação no Postman — CT-04 Limite Máximo de Caracteres
 
-## Endpoint
-`GET http://localhost:3000/medicamentos?substancia={valor}`
-
-## Configuração da Requisição
+## Configuração padrão
 
 ### Headers
+
 | Key | Value |
 |-----|-------|
 | Content-Type | application/json |
+| Authorization | Bearer {{token}} |
 
-### Autenticação
-Não aplicável (endpoint público).
+### Pré-requisito
+
+Execute `POST /api/auth/login` para obter o token antes de executar os testes.
 
 ---
 
-## Caso de Teste 01 — Substância completa existente
+## CT-04A — Nome com 255 caracteres (limite válido)
 
-### URL
 ```
-GET http://localhost:3000/medicamentos?substancia=Dipirona Monoidratada
+POST http://localhost:3000/api/medicamentos
 ```
 
-### Testes (Postman → aba Tests)
+### Body (Request)
+
+```json
+{
+  "nome": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+  "substancias": ["Substância Teste"],
+  "dataFabricacao": "01/06/2025",
+  "descricao": "Medicamento para teste de limite de caracteres."
+}
+```
+
+> O valor acima contém exatamente 255 caracteres "A".
+
+### Testes (Postman — Tests)
+
 ```javascript
-pm.test("Status code deve ser 200", function () {
-  pm.response.to.have.status(200);
+pm.test("Status code deve ser 201", function () {
+  pm.response.to.have.status(201);
 });
-pm.test("Status deve ser sucesso", function () {
+pm.test("Nome de 255 chars aceito com sucesso", function () {
   var json = pm.response.json();
-  pm.expect(json.status).to.eql("sucesso");
-});
-pm.test("Deve retornar ao menos 1 medicamento", function () {
-  var json = pm.response.json();
-  pm.expect(json.total).to.be.greaterThan(0);
-});
-pm.test("Resultado deve conter a substância informada", function () {
-  var json = pm.response.json();
-  var temSubstancia = json.dados.some(m =>
-    m.substancias.some(s => s.toLowerCase().includes("dipirona"))
-  );
-  pm.expect(temSubstancia).to.be.true;
+  pm.expect(json.mensagem).to.eql("Medicamento cadastrado com sucesso");
 });
 ```
 
 ---
 
-## Caso de Teste 02 — Substância parcial existente
+## CT-04B — Nome com 256 caracteres (fora do limite)
 
-### URL
-```
-GET http://localhost:3000/medicamentos?substancia=Amox
+### Body (Request)
+
+```json
+{
+  "nome": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+  "substancias": ["Substância Teste"],
+  "dataFabricacao": "01/06/2025",
+  "descricao": "Medicamento para teste de limite de caracteres."
+}
 ```
 
-### Testes (Postman → aba Tests)
+> O valor acima contém exatamente 256 caracteres "A".
+
+### Testes (Postman — Tests)
+
 ```javascript
-pm.test("Status code deve ser 200", function () {
-  pm.response.to.have.status(200);
+pm.test("Status code deve ser 400", function () {
+  pm.response.to.have.status(400);
 });
-pm.test("Deve encontrar medicamentos com substância parcial", function () {
+pm.test("Nome de 256 chars rejeitado", function () {
   var json = pm.response.json();
-  pm.expect(json.total).to.be.greaterThan(0);
+  pm.expect(json.codigoErro).to.eql("NOME_MUITO_LONGO");
 });
 ```
-
----
-
-## Caso de Teste 03 — Substância inexistente
-
-### URL
-```
-GET http://localhost:3000/medicamentos?substancia=SubstanciaInexistente99
-```
-
-### Testes (Postman → aba Tests)
-```javascript
-pm.test("Status code deve ser 404", function () {
-  pm.response.to.have.status(404);
-});
-pm.test("Status deve ser erro", function () {
-  var json = pm.response.json();
-  pm.expect(json.status).to.eql("erro");
-});
-pm.test("Código do erro deve ser NENHUM_RESULTADO", function () {
-  var json = pm.response.json();
-  pm.expect(json.codigoErro).to.eql("NENHUM_RESULTADO");
-});
-```
-
----
-
-## Caso de Teste 04 — Substância com múltiplos resultados
-
-### URL
-```
-GET http://localhost:3000/medicamentos?substancia=a
-```
-
-### Testes (Postman → aba Tests)
-```javascript
-pm.test("Status code deve ser 200", function () {
-  pm.response.to.have.status(200);
-});
-pm.test("Deve retornar múltiplos medicamentos", function () {
-  var json = pm.response.json();
-  pm.expect(json.total).to.be.greaterThan(1);
-});
-```
-
----
-
-## Caso de Teste 05 — Busca sem parâmetro
-
-### URL
-```
-GET http://localhost:3000/medicamentos
-```
-
-### Testes (Postman → aba Tests)
-```javascript
-pm.test("Status code deve ser 200", function () {
-  pm.response.to.have.status(200);
-});
-pm.test("Deve retornar todos os medicamentos", function () {
-  var json = pm.response.json();
-  pm.expect(json.total).to.be.greaterThan(0);
-});
-```
-
----
-
-## Como executar no Postman
-
-1. Abra o Postman
-2. Crie uma nova requisição do tipo **GET**
-3. Certifique-se de que a API está rodando em `http://localhost:3000`
-4. Execute cada caso de teste individualmente alterando o parâmetro `substancia` na URL
