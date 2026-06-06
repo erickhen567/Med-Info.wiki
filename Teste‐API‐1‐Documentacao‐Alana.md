@@ -1,73 +1,62 @@
-# Documentação do Endpoint — Teste de API 1
+# Documentação da API — Busca de Medicamento por Nome
 
 ## Endpoint
-`POST /auth/login`
+
+```
+GET /api/medicamentos
+```
 
 ## Descrição
-Responsável pela autenticação de usuários administradores no sistema Med Info.
-Recebe email e senha, valida as credenciais e retorna um token JWT válido por 24 horas.
-Referências: **RF5**, **HU11**, **RN12**.
 
----
+Permite a pesquisa de medicamentos disponíveis na rede pública pelo nome comercial.
 
 ## Requisição
 
 ### Headers
+
 | Key | Value |
 |-----|-------|
 | Content-Type | application/json |
 
-### Body
-```json
-{
-  "email": "string",
-  "senha": "string"
-}
-```
+### Query Parameters
 
----
+| Parâmetro | Tipo | Descrição |
+|-----------|------|-----------|
+| nome | string | Nome ou parte do nome do medicamento |
+
+### Exemplo de Requisição
+
+```
+GET /api/medicamentos?nome=Paracetamol
+```
 
 ## Respostas
 
-### 200 — Login realizado com sucesso
+### 200 — Resultados encontrados
+
 ```json
 {
   "status": "sucesso",
-  "mensagem": "Login realizado com sucesso",
-  "dados": {
-    "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9...",
-    "perfil": "administrador",
-    "email": "admin@medinfo.com"
-  }
+  "total": 1,
+  "dados": [
+    {
+      "id": 2,
+      "nome": "Paracetamol",
+      "substancias": ["Paracetamol"],
+      "categoriaTerap": "Analgésico",
+      "tipo": "referencia",
+      "dataFabricacao": "20/02/2024"
+    }
+  ]
 }
 ```
 
-### 400 — Email inválido
-```json
-{
-  "status": "erro",
-  "mensagem": "Email inválido",
-  "codigoErro": "EMAIL_INVALIDO",
-  "timestamp": "2026-05-27T10:00:00Z"
-}
-```
+### 200 — Nenhum resultado encontrado
 
-### 400 — Campos obrigatórios ausentes
 ```json
 {
-  "status": "erro",
-  "mensagem": "Email e senha são obrigatórios",
-  "codigoErro": "CAMPOS_OBRIGATORIOS",
-  "timestamp": "2026-05-27T10:00:00Z"
-}
-```
-
-### 401 — Credenciais inválidas
-```json
-{
-  "status": "erro",
-  "mensagem": "Credenciais inválidas",
-  "codigoErro": "CREDENCIAIS_INVALIDAS",
-  "timestamp": "2026-05-27T10:00:00Z"
+  "status": "sucesso",
+  "mensagem": "Nenhum medicamento encontrado",
+  "dados": []
 }
 ```
