@@ -1,74 +1,51 @@
-# Relatório de Execução — Teste de API 1
+# Relatório de Execução de Testes — CT01 Cadastro de Medicamento
 
-## Endpoint Testado
-`GET /medicamentos`
+## Endpoint testado
 
-## Ambiente de Testes
+```
+POST /medicamentos
+```
+
+## Ambiente de testes
+
 | Item | Valor |
 |------|-------|
 | Ferramenta | Postman |
 | Ambiente | Local (localhost) |
 | Base URL | http://localhost:3000 |
-| Data de execução | 27/05/2026 |
-
----
+| Data de execução | 06/06/2026 |
 
 ## Casos de Teste e Evidências
 
-### CT01 — Listagem sem filtros
-- **Resultado esperado:** `200 — Todos os medicamentos`
-- **Resultado obtido:** `200 — Todos os medicamentos`
-- **Status:** ✅ Aprovado
+### CT01 — Cadastro com dados válidos
 
-<img width="556" height="736" alt="api1-ct01" src="https://github.com/user-attachments/assets/1e01dcc6-af2e-49cc-843d-15df550333b6" />
+**Resultado esperado:** 201 — Medicamento cadastrado com sucesso
+**Resultado obtido:** 201 — Medicamento cadastrado com sucesso
+**Status:** Aprovado
 
+Evidência (Response Body — Postman)
 
----
-
-### CT02 — Filtro por nome válido (Losartana)
-- **Resultado esperado:** `200 — Lista com medicamento Losartana`
-- **Resultado obtido:** `200 — Lista com medicamento Losartana`
-- **Status:** ✅ Aprovado
-
-<img width="564" height="725" alt="api1-ct02" src="https://github.com/user-attachments/assets/2a1f82ee-1a8c-4c0d-bff0-f87402d4928b" />
-
-
----
-
-### CT03 — Filtro por categoria (Hipoglicemiante)
-- **Resultado esperado:** `200 — Lista com medicamentos da categoria`
-- **Resultado obtido:** `200 — Lista com medicamentos da categoria`
-- **Status:** ✅ Aprovado
-
-<img width="559" height="728" alt="api1-ct03" src="https://github.com/user-attachments/assets/fcda8609-d4d3-4363-9990-b0368e2168e6" />
+```json
+{
+  "status": "sucesso",
+  "mensagem": "Medicamento cadastrado com sucesso",
+  "dados": {
+    "id": 1,
+    "nome": "Dipirona",
+    "quantidade": 100
+  }
+}
+```
+<img width="1106" height="669" alt="image" src="https://github.com/user-attachments/assets/e5bbd0ad-1afa-4591-9782-45062253e46c" />
 
 
----
-
-### CT04 — Filtro com valor inexistente
-- **Resultado esperado:** `404 — Nenhum resultado`
-- **Resultado obtido:** `404 — Nenhum resultado`
-- **Status:** ✅ Aprovado
-
-<img width="561" height="735" alt="api1-ct04" src="https://github.com/user-attachments/assets/945501f9-4b43-45fb-814c-944c9eac0f59" />
-
-
----
-
-### CT05 — Parâmetro com 1 caractere
-- **Resultado esperado:** `200 — Lista com resultados`
-- **Resultado obtido:** `200 — Lista com resultados`
-- **Status:** ✅ Aprovado
-
-<img width="556" height="732" alt="api1-ct05" src="https://github.com/user-attachments/assets/9b303974-d4b7-477b-b63f-9dd6089a4fa6" />
-
----
 
 ## Resumo dos Resultados
 
 | Total de testes | Aprovados | Reprovados |
-|----------------|-----------|------------|
-| 5 | 5 | 0 |
+|:---------------:|:---------:|:----------:|
+| 1 | 1 | 0 |
 
 ## Conclusão
-Os testes executados apresentaram conformidade com o comportamento esperado do endpoint `GET /medicamentos`, sem divergências entre resultado obtido e resultado esperado.
+
+O teste executado apresentou conformidade com o comportamento esperado do endpoint, sem divergências entre resultado obtido e resultado esperado.
