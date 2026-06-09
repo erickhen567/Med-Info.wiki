@@ -108,10 +108,12 @@
 
 ### Testes de API
 - [API 1 — Modelagem](https://github.com/erickhen567/Med-Info/wiki/Teste‐API‐1‐Modelagem‐ErickLopes)
+- [API 1 — Documentação](https://github.com/erickhen567/Med-Info/wiki/Teste‐API‐2‐Documentacao‐ErickLopes)
 - [API 1 — Implementação](https://github.com/erickhen567/Med-Info/wiki/Teste‐API‐1‐Implementacao‐Postman‐ErickLopes)
 - [API 1 — Relatório](https://github.com/erickhen567/Med-Info/wiki/Teste‐API‐1‐Relatorio‐ErickLopes)
 - [API 2 — Modelagem](https://github.com/erickhen567/Med-Info/wiki/Teste‐API‐2‐Modelagem‐ErickLopes)
 - [API 2 — Documentação](https://github.com/erickhen567/Med-Info/wiki/Teste‐API‐2‐Documentacao‐ErickLopes)
+- [API 2 — Implementação](https://github.com/erickhen567/Med-Info/wiki/Teste‐API‐1‐Implementacao‐Postman‐ErickLopes)
 - [API 2 — Relatório](https://github.com/erickhen567/Med-Info/wiki/Teste‐API‐2‐Relatorio‐ErickLopes)
 
 ### Testes de Interface
