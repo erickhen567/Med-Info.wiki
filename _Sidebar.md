@@ -97,10 +97,10 @@
 - [API 2 — Documentação](https://claude.ai/chat/Teste%E2%80%90API%E2%80%902%E2%80%90Documentacao%E2%80%90Alberto)
 - [API 2 — Relatório](https://claude.ai/chat/Teste%E2%80%90API%E2%80%902%E2%80%90Relatorio%E2%80%90Alberto)
 ### Testes de Interface
-- [[UI 1 — Modelagem](https://claude.ai/chat/Teste%E2%80%90UI%E2%80%901%E2%80%90Modelagem%E2%80%90Alberto)
-- [[UI 1 — Relatório](https://claude.ai/chat/Teste%E2%80%90UI%E2%80%901%E2%80%90Relatorio%E2%80%90Alberto)
-- [[UI 2 — Modelagem](https://claude.ai/chat/Teste%E2%80%90UI%E2%80%902%E2%80%90Modelagem%E2%80%90Alberto)
-- [[UI 2 — Relatório](https://claude.ai/chat/Teste%E2%80%90UI2%E2%80%90Relatorio%E2%80%90Alberto)
+- [UI 1 — Modelagem](https://claude.ai/chat/Teste%E2%80%90UI%E2%80%901%E2%80%90Modelagem%E2%80%90Alberto)
+- [UI 1 — Relatório](https://claude.ai/chat/Teste%E2%80%90UI%E2%80%901%E2%80%90Relatorio%E2%80%90Alberto)
+- [UI 2 — Modelagem](https://claude.ai/chat/Teste%E2%80%90UI%E2%80%902%E2%80%90Modelagem%E2%80%90Alberto)
+- [UI 2 — Relatório](https://claude.ai/chat/Teste%E2%80%90UI2%E2%80%90Relatorio%E2%80%90Alberto)
 
 ---
 
