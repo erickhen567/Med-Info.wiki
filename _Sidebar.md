@@ -28,6 +28,7 @@
 - [Controle de Risco](https://github.com/erickhen567/Med-Info/wiki/Controle-de-Risco)
 - [Rastreabilidade](https://github.com/erickhen567/Med-Info/wiki/Matriz-de-Rastreabilidade)
 
+---
 
 ## Testes — Alana
 
