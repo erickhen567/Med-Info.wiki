@@ -76,31 +76,31 @@
 - [API 1 — Relatório](https://github.com/erickhen567/Med-Info/wiki/Teste‐API‐1‐Relatorio‐Felipe)
 - [API 2 — Modelagem](https://github.com/erickhen567/Med-Info/wiki/Teste‐API‐2‐Modelagem‐Felipe)
 - [API 2 — Documentação](https://github.com/erickhen567/Med-Info/wiki/Teste%E2%80%90API%E2%80%902%E2%80%90Documentacao%E2%80%90Felipe)
-- [API 2 — Relatório](https://claude.ai/chat/Teste%E2%80%90API%E2%80%902%E2%80%90Relatorio%E2%80%90Felipe)
+- [API 2 — Relatório](https://github.com/erickhen567/Med-Info/wiki/Teste%E2%80%90API%E2%80%902%E2%80%90Relatorio%E2%80%90Felipe)
 
 ### Testes de Interface
-- [UI 1 — Modelagem](https://claude.ai/chat/Teste%E2%80%90UI%E2%80%901%E2%80%90Modelagem%E2%80%90Felipe)
-- [UI 1 — Relatório](https://claude.ai/chat/Teste%E2%80%90UI%E2%80%901%E2%80%90Relatorio%E2%80%90Felipe)
-- [UI 2 — Modelagem](https://claude.ai/chat/Teste%E2%80%90UI%E2%80%902%E2%80%90Modelagem%E2%80%90Felipe)
-- [UI 2 — Relatório](https://claude.ai/chat/Teste%E2%80%90UI%E2%80%902%E2%80%90Relatorio%E2%80%90Felipe)
+- [UI 1 — Modelagem](https://github.com/erickhen567/Med-Info/wiki/Teste%E2%80%90UI%E2%80%901%E2%80%90Modelagem%E2%80%90Felipe)
+- [UI 1 — Relatório](https://github.com/erickhen567/Med-Info/wiki/Teste%E2%80%90UI%E2%80%901%E2%80%90Relatorio%E2%80%90Felipe)
+- [UI 2 — Modelagem](https://github.com/erickhen567/Med-Info/wiki/Teste%E2%80%90UI%E2%80%902%E2%80%90Modelagem%E2%80%90Felipe)
+- [UI 2 — Relatório](https://github.com/erickhen567/Med-Info/wiki/Teste%E2%80%90UI%E2%80%902%E2%80%90Relatorio%E2%80%90Felipe)
 
 ---
 
 ## Testes — Alberto
 
 ### Testes de API
-- [API 1 — Modelagem](https://claude.ai/chat/Teste%E2%80%90API%E2%80%901%E2%80%90Modelagem%E2%80%90Alberto)
-- [API 1 — Documentação](https://claude.ai/chat/Teste%E2%80%90API%E2%80%901%E2%80%90Documentacao%E2%80%90Alberto)
-- [API 1 — Implementação](https://claude.ai/chat/Teste%E2%80%90API%E2%80%901%E2%80%90Implementacao%E2%80%90Postman%E2%80%90Alberto)
-- [API 1 — Relatório](https://claude.ai/chat/Teste%E2%80%90API%E2%80%901%E2%80%90Relatorio%E2%80%90Alberto)
-- [API 2 — Modelagem](https://claude.ai/chat/Teste%E2%80%90API%E2%80%902%E2%80%90Modelagem%E2%80%90Alberto)
-- [API 2 — Documentação](https://claude.ai/chat/Teste%E2%80%90API%E2%80%902%E2%80%90Documentacao%E2%80%90Alberto)
-- [API 2 — Relatório](https://claude.ai/chat/Teste%E2%80%90API%E2%80%902%E2%80%90Relatorio%E2%80%90Alberto)
+- [API 1 — Modelagem](https://github.com/erickhen567/Med-Info/wiki/Teste%E2%80%90API%E2%80%901%E2%80%90Modelagem%E2%80%90Alberto)
+- [API 1 — Documentação](https://github.com/erickhen567/Med-Info/wiki/Teste%E2%80%90API%E2%80%901%E2%80%90Documentacao%E2%80%90Alberto)
+- [API 1 — Implementação](https://github.com/erickhen567/Med-Info/wiki/Teste%E2%80%90API%E2%80%901%E2%80%90Implementacao%E2%80%90Postman%E2%80%90Alberto)
+- [API 1 — Relatório](https://github.com/erickhen567/Med-Info/wiki/Teste%E2%80%90API%E2%80%901%E2%80%90Relatorio%E2%80%90Alberto)
+- [API 2 — Modelagem](https://github.com/erickhen567/Med-Info/wiki/Teste%E2%80%90API%E2%80%902%E2%80%90Modelagem%E2%80%90Alberto)
+- [API 2 — Documentação](https://github.com/erickhen567/Med-Info/wiki/Teste%E2%80%90API%E2%80%902%E2%80%90Documentacao%E2%80%90Alberto)
+- [API 2 — Relatório](https://github.com/erickhen567/Med-Info/wiki/Teste%E2%80%90API%E2%80%902%E2%80%90Relatorio%E2%80%90Alberto)
 ### Testes de Interface
-- [UI 1 — Modelagem](https://claude.ai/chat/Teste%E2%80%90UI%E2%80%901%E2%80%90Modelagem%E2%80%90Alberto)
-- [UI 1 — Relatório](https://claude.ai/chat/Teste%E2%80%90UI%E2%80%901%E2%80%90Relatorio%E2%80%90Alberto)
-- [UI 2 — Modelagem](https://claude.ai/chat/Teste%E2%80%90UI%E2%80%902%E2%80%90Modelagem%E2%80%90Alberto)
-- [UI 2 — Relatório](https://claude.ai/chat/Teste%E2%80%90UI2%E2%80%90Relatorio%E2%80%90Alberto)
+- [UI 1 — Modelagem](https://github.com/erickhen567/Med-Info/wiki/Teste%E2%80%90UI%E2%80%901%E2%80%90Modelagem%E2%80%90Alberto)
+- [UI 1 — Relatório](https://github.com/erickhen567/Med-Info/wiki/Teste%E2%80%90UI%E2%80%901%E2%80%90Relatorio%E2%80%90Alberto)
+- [UI 2 — Modelagem](https://github.com/erickhen567/Med-Info/wiki/Teste%E2%80%90UI%E2%80%902%E2%80%90Modelagem%E2%80%90Alberto)
+- [UI 2 — Relatório](https://github.com/erickhen567/Med-Info/wiki/Teste%E2%80%90UI%E2%80%902%E2%80%90Relatorio%E2%80%90Alberto)
 
 ---
 
