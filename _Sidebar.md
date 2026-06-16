@@ -24,7 +24,7 @@
 
 ## FMEA e Controle de Risco
 
-- [Análise FMEA](https://github.com/erickhen567/Med-Info/wiki/Análise-e-controle-de-risco-do-produto-UNIFICADA)
+- [Análise FMEA](https://github.com/erickhen567/Med-Info/wiki/An%C3%A1lise-e-Controle-de-Risco-do-Produto-%E2%80%90-UNIFICADA)
 - [Controle de Risco](https://github.com/erickhen567/Med-Info/wiki/Controle-de-Risco)
 - [Rastreabilidade](https://github.com/erickhen567/Med-Info/wiki/Matriz-de-Rastreabilidade)
 
