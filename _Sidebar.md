@@ -75,7 +75,7 @@
 - [API 1 — Implementação](https://github.com/erickhen567/Med-Info/wiki/Teste‐API‐1‐Implementacao‐Postman‐Felipe)
 - [API 1 — Relatório](https://github.com/erickhen567/Med-Info/wiki/Teste‐API‐1‐Relatorio‐Felipe)
 - [API 2 — Modelagem](https://github.com/erickhen567/Med-Info/wiki/Teste‐API‐2‐Modelagem‐Felipe)
-- [API 2 — Documentação](https://claude.ai/chat/Teste%E2%80%90API%E2%80%902%E2%80%90Documentacao%E2%80%90Felipe)
+- [API 2 — Documentação](https://github.com/erickhen567/Med-Info/wiki/Teste%E2%80%90API%E2%80%902%E2%80%90Documentacao%E2%80%90Felipe)
 - [API 2 — Relatório](https://claude.ai/chat/Teste%E2%80%90API%E2%80%902%E2%80%90Relatorio%E2%80%90Felipe)
 
 ### Testes de Interface
