@@ -39,7 +39,6 @@
 - [API 1 — Relatório](https://github.com/erickhen567/Med-Info/wiki/Teste‐API‐1‐Relatorio‐Alana)
 - [API 2 — Modelagem](https://github.com/erickhen567/Med-Info/wiki/Teste‐API‐2‐Modelagem‐Alana)
 - [API 2 — Documentação](https://github.com/erickhen567/Med-Info/wiki/Teste‐API‐2‐Documentacao‐Alana)
-- [API 2 — Implementação](https://github.com/erickhen567/Med-Info/wiki/Teste%E2%80%90API%E2%80%902%E2%80%90Implementacao%E2%80%90Postman%E2%80%90Alana)
 - [API 2 — Relatório](https://github.com/erickhen567/Med-Info/wiki/Teste‐API‐2‐Relatorio‐Alana)
 
 ### Testes de Interface
@@ -77,7 +76,6 @@
 - [API 1 — Relatório](https://github.com/erickhen567/Med-Info/wiki/Teste‐API‐1‐Relatorio‐Erick‐Henrique)
 - [API 2 — Modelagem](https://github.com/erickhen567/Med-Info/wiki/Teste‐API‐2‐Modelagem‐Erick‐Henrique)
 - [API 2 — Documentação](https://github.com/erickhen567/Med-Info/wiki/Teste‐API‐2‐Documentacao‐Erick‐Henrique)
-- [API 2 — Implementação](https://github.com/erickhen567/Med-Info/wiki/Teste%E2%80%90API%E2%80%902%E2%80%90Implementacao%E2%80%90Postman%E2%80%90ErickHenrique)
 - [API 2 — Relatório](https://github.com/erickhen567/Med-Info/wiki/Teste‐API‐2‐Relatorio‐Erick‐Henrique)
 
 ### Testes de Interface
@@ -116,7 +114,6 @@
 - [API 1 — Relatório](https://github.com/erickhen567/Med-Info/wiki/Teste‐API‐1‐Relatorio‐Felipe)
 - [API 2 — Modelagem](https://github.com/erickhen567/Med-Info/wiki/Teste‐API‐2‐Modelagem‐Felipe)
 - [API 2 — Documentação](https://github.com/erickhen567/Med-Info/wiki/Teste%E2%80%90API%E2%80%902%E2%80%90Documentacao%E2%80%90Felipe)
-- [API 2 — Implementação](https://github.com/erickhen567/Med-Info/wiki/Teste%E2%80%90API%E2%80%902%E2%80%90Implementacao%E2%80%90Postman%E2%80%90Felipe)
 - [API 2 — Relatório](https://github.com/erickhen567/Med-Info/wiki/Teste%E2%80%90API%E2%80%902%E2%80%90Relatorio%E2%80%90Felipe)
 
 ### Testes de Interface
